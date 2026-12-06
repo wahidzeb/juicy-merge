@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script>try{if(localStorage.getItem('zg-seen-juicy-merge'))document.documentElement.classList.add('zg-ret')}catch(e){}</script><!--zg-flowjs--><script>(function(){var EV=['pointerdown','pointerup','pointermove','pointercancel','touchstart','touchmove','touchend','touchcancel','mousedown','mouseup','mousemove','click','dblclick','wheel','keydown','keyup','keypress','contextmenu'];
+<head><!--zgp1206:juicy-merge--><script data-zgp="top">
+/* Space / arrow / page keys: keep the page still while the game is on screen (the game still gets the key) */
+(function(){var K=/^( |Spacebar|ArrowUp|ArrowDown|ArrowLeft|ArrowRight|PageUp|PageDown)$/;
+window.addEventListener('keydown',function(e){if(!K.test(e.key)||e.altKey||e.ctrlKey||e.metaKey)return;
+if(!document.documentElement.classList.contains('zg-ret')||window.scrollY>window.innerHeight*.5)return;var t=e.target;if(!t||!t.closest)return;
+if(t.isContentEditable||t.closest('input,textarea,select,[contenteditable]'))return;
+if(t.closest('#zg-flow')){try{t.blur()}catch(x){}e.preventDefault();return}
+if(e.key===' '&&t.closest('button,a,summary')&&t.offsetParent)return;
+e.preventDefault()},true)})();
+</script><!--/zgp1206:juicy-merge--><script>try{if(localStorage.getItem('zg-seen-juicy-merge'))document.documentElement.classList.add('zg-ret')}catch(e){}</script><!--zg-flowjs--><script>(function(){var EV=['pointerdown','pointerup','pointermove','pointercancel','touchstart','touchmove','touchend','touchcancel','mousedown','mouseup','mousemove','click','dblclick','wheel','keydown','keyup','keypress','contextmenu'];
 function go(){var a=document.getElementById('zg-flow');if(!a)return;try{a.scrollIntoView({behavior:'smooth',block:'start'})}catch(x){a.scrollIntoView()}try{var h=a.querySelector('h1');h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}catch(x){}}
 var de=document.documentElement;function sc(){de.classList.toggle('zg-art',window.scrollY>window.innerHeight*.6)}window.addEventListener('scroll',sc,{passive:true});sc();
 function up(){try{window.scrollTo({top:0,behavior:'smooth'})}catch(x){window.scrollTo(0,0)}}
@@ -235,7 +244,10 @@ html.zg-art #zmgBtn,html.zg-art #zgShare{display:none!important}
 #zg-flow .zg-foot{margin-top:18px;font-size:14px;color:#ddd6fe}
 #zg-flow .zg-back{position:sticky;top:10px;z-index:3;box-shadow:0 4px 14px rgba(0,0,0,.45)}</style><!--/zg-flowcss-->
 <style id="zg-share-play">/* Share shows only on menus, pause and results: hidden at once when play starts */body:not(:has(#mModes:not(.hidden))):not(:has(#sTitle:not(.hidden))):not(:has(#mPause:not(.hidden))):not(:has(#mOver:not(.hidden))) #zgShare{display:none!important}</style>
-<script type="application/ld+json" id="zg-crumbs-ld">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zaibgames.com/"}, {"@type": "ListItem", "position": 2, "name": "Puzzle", "item": "https://zaibgames.com/games/puzzle/"}, {"@type": "ListItem", "position": 3, "name": "Juicy Merge", "item": "https://zaibgames.com/juicy-merge/"}]}</script></head>
+<script type="application/ld+json" id="zg-crumbs-ld">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zaibgames.com/"}, {"@type": "ListItem", "position": 2, "name": "Puzzle", "item": "https://zaibgames.com/games/puzzle/"}, {"@type": "ListItem", "position": 3, "name": "Juicy Merge", "item": "https://zaibgames.com/juicy-merge/"}]}</script><!--zgp1206:juicy-merge--><style>
+/* Wide screens (desktop): the jar is a tall column, so stack the logo above the buttons inside it */
+@media (min-height:640px){body.land #sTitle .mid{flex-direction:column;gap:14px}}
+</style><!--/zgp1206:juicy-merge--></head>
 <body><!--zg-game--><div id="zg-game">
 <!--zg-about--><noscript><div id="zg-about" style="position:fixed;inset:0;overflow:auto;z-index:2147483000;background:#0b0820;color:#f4f1ff;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:20px 20px 40px;text-align:left"><div style="max-width:720px;margin:0 auto"><h1 style="font-size:28px;margin:0 0 8px">Juicy Merge: free to play in your browser</h1><p><b>Juicy Merge needs JavaScript to run.</b> Turn JavaScript on and reload this page to play. It is free, with no download or sign-up.</p><p><a style="color:#c4b5fd" href="/guides/juicy-merge/">Read the Juicy Merge guide</a> or <a style="color:#c4b5fd" href="/">play another game</a>.</p></div></div></noscript><!--/zg-about-->
 <!--zg-info--><div id="zg-info" data-title="#sTitle" style="display:none"><style>#zg-info{position:fixed;left:0;right:0;bottom:0;z-index:2147482000;font:700 13px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;-webkit-text-size-adjust:100%;text-align:center;pointer-events:none}
